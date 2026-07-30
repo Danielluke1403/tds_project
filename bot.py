@@ -80,7 +80,7 @@ TOOLS = [
                 "call response.raise_for_status(), then load them into pandas. "
                 "Always print() the final answer. "
                 "If a download fails, try another public source if appropriate instead of guessing."
-)
+),
             "parameters": {
                 "type": "object",
                 "properties": {"code": {"type": "string", "description": "Python source to execute"}},
