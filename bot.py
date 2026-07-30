@@ -74,11 +74,13 @@ TOOLS = [
         "function": {
             "name": "run_python",
             "description": (
-                "Run Python code on the server and get its printed output. "
-                "pandas, numpy, requests, bs4, openpyxl are installed and the "
-                "network is available (download public datasets with requests). "
-                "Always print() what you need to see."
-            ),
+                "Run Python code on the server and return the printed output. "
+                "Installed libraries include pandas, numpy, requests, bs4, openpyxl and lxml. "
+                "For remote CSV or Excel files, first download them using requests.get(url, timeout=15), "
+                "call response.raise_for_status(), then load them into pandas. "
+                "Always print() the final answer. "
+                "If a download fails, try another public source if appropriate instead of guessing."
+)
             "parameters": {
                 "type": "object",
                 "properties": {"code": {"type": "string", "description": "Python source to execute"}},
